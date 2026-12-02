@@ -1,0 +1,21 @@
+# Данные и артефакты — не храним в репозитории
+creditcard.csv
+*.csv
+models/
+*.pkl
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
